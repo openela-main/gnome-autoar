@@ -1,6 +1,6 @@
 Name:           gnome-autoar
 Version:        0.4.1
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Archive library
 
 License:        LGPLv2+
@@ -84,6 +84,10 @@ developing applications that use %{name}.
 
 
 %changelog
+* Mon Dec 01 2025 Tomas Popela <tpopela@redhat.com> - 0.4.1-3
+- Ship gnome-autoar-devel in CRB
+  Resolves: RHEL-120219
+
 * Tue Dec 07 2021 Ondrej Holy <oholy@redhat.com> - 0.4.1-2
 - Fix extraction of raw format archives
 - Run embedded test suite as a part of the build
